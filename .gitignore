@@ -1,0 +1,42 @@
+# ── secrets: NEVER commit private keys ──
+*.key
+key.pem
+key*.pem*
+*.pfx
+# TLS certs are machine-specific and regenerated via backend/certs/*.py;
+# keep only the generator scripts, not the cert/key material.
+backend/certs/*
+!backend/certs/*.py
+
+# ── capture data: contains PlayFab tokens, EntityTokens, Steam IDs, account identity ──
+*.log
+*.saz
+
+# ── python ──
+__pycache__/
+*.pyc
+*.pyo
+
+# ── runtime control / state ──
+csd_mode.txt
+
+# ── build artifacts & binaries ──
+build/
+*.dll
+*.exe
+*.obj
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.o
+*.a
+
+# ── backups / scratch output ──
+*.bak
+*.bak-*
+*.out
+*.err
+
+# ── vendored third-party (own repos; obtain separately for the deprecated d3d12 proxy build) ──
+thirdparty/
